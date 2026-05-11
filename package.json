@@ -18,6 +18,7 @@
   },
   "homepage": "https://github.com/kritilatherweb/nextauth#readme",
   "description": "",
+  "type": "module",
   "dependencies": {
     "express": "^5.2.1"
   },
